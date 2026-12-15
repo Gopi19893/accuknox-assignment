@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="420" style="background:#fff;font-family:Arial,sans-serif">
+<text x="350" y="35" text-anchor="middle" font-size="18" font-weight="bold">Student Test Scores (Average: 83.33)</text>
+<line x1="60" y1="360" x2="670" y2="360" stroke="#333" stroke-width="2"/>
+<line x1="60" y1="80" x2="60" y2="360" stroke="#333" stroke-width="2"/>
+<rect x="90" y="113.6" width="65" height="246.4" fill="#4C78A8" rx="3"/>
+<text x="122.5" y="107.6" text-anchor="middle" font-size="12" font-weight="bold">88</text>
+<text x="122.5" y="380" text-anchor="middle" font-size="12">Aarav</text>
+<rect x="185" y="96.8" width="65" height="263.2" fill="#4C78A8" rx="3"/>
+<text x="217.5" y="90.8" text-anchor="middle" font-size="12" font-weight="bold">94</text>
+<text x="217.5" y="380" text-anchor="middle" font-size="12">Priya</text>
+<rect x="280" y="147.2" width="65" height="212.8" fill="#4C78A8" rx="3"/>
+<text x="312.5" y="141.2" text-anchor="middle" font-size="12" font-weight="bold">76</text>
+<text x="312.5" y="380" text-anchor="middle" font-size="12">Rohan</text>
+<rect x="375" y="130.4" width="65" height="229.6" fill="#4C78A8" rx="3"/>
+<text x="407.5" y="124.4" text-anchor="middle" font-size="12" font-weight="bold">82</text>
+<text x="407.5" y="380" text-anchor="middle" font-size="12">Sneha</text>
+<rect x="470" y="105.2" width="65" height="254.8" fill="#4C78A8" rx="3"/>
+<text x="502.5" y="99.2" text-anchor="middle" font-size="12" font-weight="bold">91</text>
+<text x="502.5" y="380" text-anchor="middle" font-size="12">Kabir</text>
+<rect x="565" y="166.8" width="65" height="193.2" fill="#4C78A8" rx="3"/>
+<text x="597.5" y="160.8" text-anchor="middle" font-size="12" font-weight="bold">69</text>
+<text x="597.5" y="380" text-anchor="middle" font-size="12">Ananya</text>
+<line x1="60" y1="126.7" x2="670" y2="126.7" stroke="#E45756" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="665" y="120.7" text-anchor="end" font-size="12" fill="#E45756" font-weight="bold">Avg: 83.33</text>
+</svg>
